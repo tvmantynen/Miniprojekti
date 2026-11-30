@@ -1,0 +1,6 @@
+- name: Configure Debian server
+  hosts: localhost
+  become: true
+
+  roles:
+    - users
