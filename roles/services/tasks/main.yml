@@ -1,0 +1,12 @@
+---
+- name: Ensure ssh service is enabled and running
+  ansible.builtin.service:
+    name: ssh
+    state: started
+    enabled: true
+
+- name: Ensure ufw service is enabled and running
+  ansible.builtin.service:
+    name: ufw
+    state: started
+    enabled: true
