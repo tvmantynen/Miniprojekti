@@ -4,3 +4,6 @@
 
   roles:
     - users
+    - ssh
+    - firewall
+    - services
