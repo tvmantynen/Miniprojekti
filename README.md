@@ -96,12 +96,20 @@ Rooli varmistaa, että ssh ja ufw ovat käynnissä. Ne myös käynnistyvät auto
 
 ## Yhteinen playbook 
 
-Roolit lisättiin site.yml-tiedostoon 
+Roolit lisättiin site.yml-tiedostoon
 
 
+`2026-12-02 klo 09:42`
 
-### Käyttäjähallinta sekä pakettien asennus
-2026-11-30 start 16:25 / MacBook Pro (Apple M3 Pro) / macOS Tahoe version 26.6.1
+```Bash
+ansisle-playbook -I hosts.ini site.yml -K
+```
+
+<img width="1213" height="355" alt="2026-12-02 at 9 42 58" src="https://github.com/user-attachments/assets/772fac75-157b-420a-a7cf-4c7fc8254f3c" />
+
+
+<img width="1223" height="73" alt="2026-12-02 at 9 47 03" src="https://github.com/user-attachments/assets/e93400f8-3aa2-4485-bd3a-cf1322a9e7b7" />
+
 
 
 
