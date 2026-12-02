@@ -7,3 +7,4 @@
     - ssh
     - firewall
     - services
+    - packages

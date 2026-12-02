@@ -1,0 +1,9 @@
+- name: Install required packages
+  ansible.builtin.apt:
+    name:
+      - curl
+      - tree
+      - htop
+    state: present
+    update_cache: true
+
