@@ -101,6 +101,8 @@ Roolit lisättiin site.yml-tiedostoon
 
 `2026-12-02 klo 09:42`
 
+Ensimmäisen testin jälkeen todettiin playbookin toimivan. Tämän jälkeen playbook ajettin myös toistamiseen idempotentin testaamiseksi. Toisella ajokerralla Ansiböe ei tehnyt tarpeettomia muutoksia, vaan tuloksena oli changed=0. Tämä osoitti automaation toimivan idempotentisti eli järjestelmän ollessa jo määritellyssä tilassa Ansible ei muuta sistä uudelleen tarpeettomasti.
+
 ```Bash
 ansible-playbook -I hosts.ini site.yml -K
 ```
@@ -110,7 +112,6 @@ ansible-playbook -I hosts.ini site.yml -K
 
 <img width="1223" height="73" alt="2026-12-02 at 9 47 03" src="https://github.com/user-attachments/assets/e93400f8-3aa2-4485-bd3a-cf1322a9e7b7" />
 
-Idempotentti todettu. Playbook ei tehnyt tarpettomia muutoksia.
 
 
 
